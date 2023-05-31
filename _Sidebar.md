@@ -9,4 +9,4 @@
 * [Visual Studio Code](vscode)
 ---
 ## [raylib](https://www.raylib.com/) Projects
-* [GCC on Linux](ray-gcc-linux)
+* [raylib GCC on Linux](ray-gcc-linux)
