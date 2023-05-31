@@ -7,3 +7,6 @@
 * [EMCC on Linux](emcc-linux)
 * [Cross Platform](cross-platform)
 * [Visual Studio Code](vscode)
+---
+## [raylib](https://www.raylib.com/) Projects
+* [GCC on Linux](ray-gcc-linux)
